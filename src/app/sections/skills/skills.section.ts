@@ -18,7 +18,7 @@ type CategoryKey = "all" | Skill["category"];
   imports: [CommonModule, RevealOnScrollDirective],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <section id="skills" class="relative py-28 sm:py-36">
+    <section id="skills" class="relative overflow-hidden py-28 sm:py-36">
       <!-- Background -->
       <div
         class="gradient-orb left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 opacity-30"
