@@ -91,9 +91,9 @@ type CategoryKey = "all" | Skill["category"];
               <div class="relative">
                 <div class="flex items-start justify-between gap-3">
                   <div>
-                    <h3 class="text-base font-semibold text-fg">
+                    <p class="text-base font-semibold text-fg">
                       {{ skill.name }}
-                    </h3>
+                    </p>
                     <p
                       class="mt-1 text-[11px] uppercase tracking-widest text-fg-soft"
                     >
@@ -176,12 +176,11 @@ export class SkillsSection {
     "TypeScript",
     "Signals",
     "RxJS",
-    "NgRx",
     "Tailwind",
     "PrimeNG",
     "Angular Material",
     "Nx",
-    "Jest",
+    "Jasmine & Karma",
     "Azure DevOps",
     "Jira",
     "GraphQL",
@@ -191,12 +190,11 @@ export class SkillsSection {
     "TypeScript",
     "Signals",
     "RxJS",
-    "NgRx",
     "Tailwind",
     "PrimeNG",
     "Angular Material",
     "Nx",
-    "Jest",
+    "Jasmine & Karma",
     "Azure DevOps",
     "Jira",
     "GraphQL",
