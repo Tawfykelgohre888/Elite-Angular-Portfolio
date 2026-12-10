@@ -24,6 +24,8 @@ export interface Project {
   readonly description: string;
   readonly tech: readonly string[];
   readonly highlights: readonly string[];
+  readonly repo?: string;
+  readonly demo?: string;
   readonly accent: "violet" | "cyan" | "pink";
 }
 
@@ -34,6 +36,8 @@ export interface Profile {
   readonly summary: string;
   readonly email: string;
   readonly phone: string;
+  readonly whatsapp: string;
+  readonly callPhone: string;
   readonly location: string;
   readonly github: string;
   readonly linkedin: string;
