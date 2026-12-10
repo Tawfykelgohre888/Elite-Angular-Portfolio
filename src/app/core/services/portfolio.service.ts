@@ -15,12 +15,14 @@ import {
 export class PortfolioService {
   private readonly _profile = signal<Profile>({
     name: "Tawfik Abdelrahman Elgohare",
-    title: " Frontend Developer",
+    title: "Frontend Developer",
     tagline: "Crafting cinematic, signal-driven interfaces with Angular.",
     summary:
-      "Results-oriented Angular Frontend Developer with a proven track record building diverse web applications — E-commerce platforms, Educational systems, and ERP solutions. I transform complex business requirements into seamless digital experiences using Angular (v14+), RxJS, NgRx, and the latest Signal-based primitives.",
+      "Angular frontend developer with 1.5+ years of experience. I build storefronts, dashboards and internal tools with Angular and TypeScript. I care about clean component structure, typed data, and interfaces that stay usable on a slow connection.",
     email: "tawfykelgohre8@gmail.com",
     phone: "01000606725",
+    whatsapp: "201000606725",
+    callPhone: "201102663806",
     location: "Cairo, Egypt",
     github: "github.com/Tawfykelgohre888",
     linkedin: "linkedin.com/in/tawfik-elgohre",
@@ -43,7 +45,6 @@ export class PortfolioService {
     { name: "CSS3", category: "frontend", level: 92, accent: "violet" },
 
     { name: "RxJS", category: "state", level: 85, accent: "cyan" },
-    { name: "NgRx", category: "state", level: 82, accent: "cyan" },
     { name: "Angular Signals", category: "state", level: 80, accent: "cyan" },
     { name: "Reactive Forms", category: "state", level: 88, accent: "cyan" },
 
@@ -158,16 +159,16 @@ export class PortfolioService {
   private readonly _projects = signal<readonly Project[]>([
     {
       id: "proj-1",
-      title: "Rosr E-Commerce & Admin Dashboard",
+      title: "Rose E-Commerce & Admin Dashboard",
       tagline: "Nx Monorepo — Storefront + Admin",
       period: "11/2025 — 04/2026",
       description:
         "Scalable Nx Monorepo separating Storefront and Admin Dashboard, with reusable libraries for shared UI, API services, and TypeScript interfaces.",
-      tech: ["Angular", "Nx", "NgRx", "RxJS", "TypeScript", "Tailwind"],
+      tech: ["Angular", "Nx", "RxJS", "TypeScript", "Tailwind"],
       highlights: [
         "Built scalable Monorepo architecture using Nx.",
         "Reusable libraries for shared UI components, API services, and interfaces.",
-        "Managed complex state (Cart & Analytics) using NgRx and RxJS.",
+        "Managed cart and analytics state across both apps.",
         "Implemented Role-based Routing and secure auth flows across both platforms.",
       ],
       accent: "violet",
@@ -185,6 +186,7 @@ export class PortfolioService {
         "Enabled real-time exam submission and instant results viewing.",
       ],
       accent: "cyan",
+      repo: "https://github.com/Tawfykelgohre888/OnlineExam",
     },
     {
       id: "proj-3",
@@ -199,6 +201,8 @@ export class PortfolioService {
         "Volunteer registration with reactive forms.",
       ],
       accent: "pink",
+      repo: "https://github.com/Tawfykelgohre888/charity",
+      demo: "https://charity-seven-iota.vercel.app",
     },
     {
       id: "proj-4",
