@@ -32,7 +32,7 @@ interface FieldErrors {
   imports: [CommonModule, FormsModule, RevealOnScrollDirective],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <section id="contact" class="relative py-28 sm:py-36">
+    <section id="contact" class="relative overflow-hidden py-28 sm:py-36">
       <!-- Background -->
       <div
         class="gradient-orb left-[5%] top-[20%] h-[420px] w-[420px]"
