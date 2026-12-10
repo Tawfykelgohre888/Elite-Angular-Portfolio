@@ -196,12 +196,11 @@ import { RevealOnScrollDirective } from "../../shared/directives/reveal-on-scrol
                   class="overflow-x-auto px-5 py-5 font-mono text-[13px] leading-relaxed text-fg-muted"
                 ><code><span class="text-accent">const</span> <span class="text-accent-bright">developer</span> = <span class="text-accent">signal</span>(&#123;
   <span class="text-fg">name</span>: <span class="text-emerald-300">'Tawfik Elgohare'</span>,
-  <span class="text-fg">role</span>: <span class="text-emerald-300">' Frontend Dev'</span>,
+  <span class="text-fg">role</span>: <span class="text-emerald-300">'Frontend Dev'</span>,
   <span class="text-fg">stack</span>: [
     <span class="text-emerald-300">'Angular'</span>,
     <span class="text-emerald-300">'TypeScript'</span>,
     <span class="text-emerald-300">'RxJS'</span>,
-    <span class="text-emerald-300">'NgRx'</span>,
     <span class="text-emerald-300">'Tailwind'</span>,
   ],
   <span class="text-fg">passion</span>: <span class="text-emerald-300">'cinematic UI'</span>,
