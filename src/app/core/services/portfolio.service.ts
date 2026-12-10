@@ -236,7 +236,7 @@ export class PortfolioService {
   readonly stats = computed(() => ({
     projects: this._projects().length,
     skills: this._skills().length,
-    yearsExperience: 2,
+    yearsExperience: 1.5,
     coursesCompleted: this._experience().filter(
       (e) => e.type === "course" || e.type === "training",
     ).length,
