@@ -92,6 +92,18 @@ import { Project } from '../../core/models/portfolio.models';
           }
         </div>
 
+        <div appRevealOnScroll class="mt-10 flex justify-center">
+          <a
+            [href]="'https://' + profile().github"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-ghost"
+          >
+            More projects on GitHub
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+
         <!-- Project Modal -->
         @if (selected(); as p) {
           <div
@@ -146,6 +158,33 @@ import { Project } from '../../core/models/portfolio.models';
                   <span class="chip">{{ tech }}</span>
                 }
               </div>
+
+              @if (p.repo || p.demo) {
+                <div class="mt-6 flex flex-wrap gap-2">
+                  @if (p.demo) {
+                    <a
+                      [href]="p.demo"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-ghost"
+                    >
+                      Live demo
+                      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                    </a>
+                  }
+                  @if (p.repo) {
+                    <a
+                      [href]="p.repo"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-ghost"
+                    >
+                      Source code
+                      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                    </a>
+                  }
+                </div>
+              }
             </div>
           </div>
         }
@@ -156,6 +195,7 @@ import { Project } from '../../core/models/portfolio.models';
 export class ProjectsSection {
   private readonly portfolio = inject(PortfolioService);
   protected readonly projects = this.portfolio.projects;
+  protected readonly profile = this.portfolio.profile;
   protected readonly selected = signal<Project | null>(null);
 
   protected readonly hasSelection = computed(() => this.selected() !== null);
