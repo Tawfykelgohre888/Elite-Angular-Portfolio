@@ -83,7 +83,11 @@ interface FieldErrors {
                 </span>
                 <div>
                   <p class="text-xs uppercase tracking-widest text-fg-soft">Email</p>
-                  <p class="font-medium text-fg">{{ profile().email }}</p>
+                  <a
+                    class="font-medium text-fg transition-colors hover:text-accent-bright"
+                    [href]="'mailto:' + profile().email"
+                    >{{ profile().email }}</a
+                  >
                 </div>
               </li>
               <li class="flex items-center gap-4">
@@ -92,7 +96,20 @@ interface FieldErrors {
                 </span>
                 <div>
                   <p class="text-xs uppercase tracking-widest text-fg-soft">Phone</p>
-                  <p class="font-medium text-fg">{{ profile().phone }}</p>
+                  <p class="font-medium text-fg">
+                    <a
+                      class="transition-colors hover:text-accent-bright"
+                      [href]="'https://wa.me/' + profile().whatsapp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >{{ profile().phone }} (WhatsApp)</a
+                    >
+                  </p>
+                  <a
+                    class="text-sm text-fg-muted transition-colors hover:text-accent-bright"
+                    [href]="'tel:+' + profile().callPhone"
+                    >{{ profile().callPhone }} (call)</a
+                  >
                 </div>
               </li>
               <li class="flex items-center gap-4">
